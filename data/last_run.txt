@@ -1,24 +1,24 @@
-Run at 2026-11-29 14:34 PKT  (daily)
-raw=168  ai_relevant=31  new=15  total_history=1259
-AI-relevant by source: {'indeed': 13, 'linkedin': 10, 'weworkremotely': 7, 'workable': 1}
+Run at 2026-11-30 15:44 PKT  (daily)
+raw=210  ai_relevant=33  new=23  total_history=1282
+AI-relevant by source: {'linkedin': 15, 'indeed': 9, 'weworkremotely': 9}
 
-indeed | "machine learning" OR "deep learning" OR "artificial intelligence" OR  | 8
-indeed | "data scientist" OR "data science" | 5
-indeed | "generative AI" OR LLM OR "large language model" OR RAG OR "prompt eng | 13
+indeed | "machine learning" OR "deep learning" OR "artificial intelligence" OR  | 7
+indeed | "data scientist" OR "data science" | 4
+indeed | "generative AI" OR LLM OR "large language model" OR RAG OR "prompt eng | 6
 indeed | "computer vision" OR NLP OR "natural language processing" | 0
-indeed | "data engineer" OR "data analyst" OR "business intelligence" OR "power | 10
-indeed | (developer OR engineer) (LLM OR "machine learning" OR "generative AI"  | 6
-linkedin | machine learning | 0
-linkedin | artificial intelligence | 0
-linkedin | data scientist | 20
+indeed | "data engineer" OR "data analyst" OR "business intelligence" OR "power | 7
+indeed | (developer OR engineer) (LLM OR "machine learning" OR "generative AI"  | 2
+linkedin | machine learning | 10
+linkedin | artificial intelligence | 25
+linkedin | data scientist | 24
 linkedin | AI engineer | 0
 linkedin | generative AI | 0
-linkedin | LLM | 0
-linkedin | computer vision | 0
-linkedin | NLP | 10
-linkedin | data engineer | 10
-linkedin | data analyst | 0
-greenhouse | Motive | 44
+linkedin | LLM | 25
+linkedin | computer vision | 12
+linkedin | NLP | 0
+linkedin | data engineer | 0
+linkedin | data analyst | 10
+greenhouse | Motive | 42
 greenhouse | Careem | 4
 greenhouse | Podium | 6
 greenhouse | Joblogic | 2
@@ -26,7 +26,7 @@ greenhouse | Nysonian | 9
 greenhouse | Vectara | 1
 greenhouse | Interview Engineering | 1
 greenhouse | apiphani | 0
-lever | Smart Working | 2
+lever | Smart Working | 1
 workable | Devsinc | 31
 workable | Jazz | 22
 workable | 9D Technologies | 8
@@ -34,4 +34,4 @@ workable | Skylabs AI | 10
 workable | Inbox Business Technologies | 9
 workable | Volga Partners | 6
 remoteok | open to Pakistan | 2
-weworkremotely | open to Pakistan | 83
+weworkremotely | open to Pakistan | 82
