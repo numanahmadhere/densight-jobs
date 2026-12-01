@@ -1,37 +1,37 @@
-Run at 2026-11-30 15:44 PKT  (daily)
-raw=210  ai_relevant=33  new=23  total_history=1282
-AI-relevant by source: {'linkedin': 15, 'indeed': 9, 'weworkremotely': 9}
+Run at 2026-12-01 23:15 PKT  (daily)
+raw=377  ai_relevant=70  new=47  total_history=1329
+AI-relevant by source: {'linkedin': 32, 'indeed': 26, 'weworkremotely': 9, 'greenhouse': 3}
 
-indeed | "machine learning" OR "deep learning" OR "artificial intelligence" OR  | 7
-indeed | "data scientist" OR "data science" | 4
-indeed | "generative AI" OR LLM OR "large language model" OR RAG OR "prompt eng | 6
-indeed | "computer vision" OR NLP OR "natural language processing" | 0
-indeed | "data engineer" OR "data analyst" OR "business intelligence" OR "power | 7
-indeed | (developer OR engineer) (LLM OR "machine learning" OR "generative AI"  | 2
-linkedin | machine learning | 10
+indeed | "machine learning" OR "deep learning" OR "artificial intelligence" OR  | 21
+indeed | "data scientist" OR "data science" | 19
+indeed | "generative AI" OR LLM OR "large language model" OR RAG OR "prompt eng | 27
+indeed | "computer vision" OR NLP OR "natural language processing" | 10
+indeed | "data engineer" OR "data analyst" OR "business intelligence" OR "power | 25
+indeed | (developer OR engineer) (LLM OR "machine learning" OR "generative AI"  | 19
+linkedin | machine learning | 0
 linkedin | artificial intelligence | 25
-linkedin | data scientist | 24
-linkedin | AI engineer | 0
-linkedin | generative AI | 0
+linkedin | data scientist | 0
+linkedin | AI engineer | 25
+linkedin | generative AI | 10
 linkedin | LLM | 25
-linkedin | computer vision | 12
-linkedin | NLP | 0
-linkedin | data engineer | 0
-linkedin | data analyst | 10
-greenhouse | Motive | 42
-greenhouse | Careem | 4
+linkedin | computer vision | 19
+linkedin | NLP | 20
+linkedin | data engineer | 25
+linkedin | data analyst | 25
+greenhouse | Motive | 40
+greenhouse | Careem | 3
 greenhouse | Podium | 6
-greenhouse | Joblogic | 2
-greenhouse | Nysonian | 9
+greenhouse | Joblogic | 6
+greenhouse | Nysonian | 8
 greenhouse | Vectara | 1
 greenhouse | Interview Engineering | 1
 greenhouse | apiphani | 0
-lever | Smart Working | 1
+lever | Smart Working | 2
 workable | Devsinc | 31
-workable | Jazz | 22
+workable | Jazz | 17
 workable | 9D Technologies | 8
 workable | Skylabs AI | 10
 workable | Inbox Business Technologies | 9
-workable | Volga Partners | 6
+workable | Volga Partners | 8
 remoteok | open to Pakistan | 2
-weworkremotely | open to Pakistan | 82
+weworkremotely | open to Pakistan | 81
