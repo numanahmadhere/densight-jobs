@@ -1,8 +1,6 @@
 name: Weekly report
 
 on:
-  schedule:
-    - cron: "0 4 * * 1"      # Monday 09:00 Pakistan time (after the daily scrape)
   workflow_dispatch:
     inputs:
       week:

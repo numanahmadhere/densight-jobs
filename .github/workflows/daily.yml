@@ -1,8 +1,6 @@
 name: Daily scrape
 
 on:
-  schedule:
-    - cron: "0 2 * * *"      # 07:00 Pakistan time, every day
   workflow_dispatch:           # "Run workflow" button for manual runs
     inputs:
       lookback_days:
